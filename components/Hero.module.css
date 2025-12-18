@@ -1,0 +1,184 @@
+.hero {
+  position: relative;
+  padding: 120px 0 100px;
+  overflow: hidden;
+}
+
+.inner {
+  position: relative;
+  z-index: 1;
+  width: min(560px, 90vw);
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: rgba(37, 211, 102, 0.1);
+  color: var(--accent);
+  font-size: 0.85rem;
+  border: 1px solid rgba(37, 211, 102, 0.3);
+  margin-bottom: 28px;
+}
+
+.title {
+  font-family: var(--font-space-grotesk);
+  font-size: clamp(2.4rem, 3.6vw, 3.8rem);
+  margin-bottom: 18px;
+}
+
+.title span {
+  color: var(--primary);
+}
+
+.description {
+  color: var(--muted);
+  font-size: 1.05rem;
+  margin-bottom: 36px;
+  max-width: 90%;
+}
+
+.actions {
+  display: flex;
+  gap: 18px;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+}
+
+.primaryAction {
+  background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+  color: #031511;
+  padding: 14px 26px;
+  border-radius: 999px;
+  font-weight: 600;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.primaryAction:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 18px 36px rgba(18, 140, 126, 0.3);
+}
+
+.secondaryAction {
+  padding: 14px 26px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  color: var(--foreground);
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.secondaryAction:hover {
+  border-color: rgba(255, 255, 255, 0.3);
+  transform: translateY(-1px);
+}
+
+.points {
+  display: flex;
+  gap: 20px;
+  color: var(--muted);
+  font-size: 0.95rem;
+  flex-wrap: wrap;
+}
+
+.points li {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.points li::before {
+  content: '•';
+  color: var(--primary);
+  font-size: 1.2rem;
+}
+
+.mockup {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.mockupCard {
+  position: absolute;
+  right: 8%;
+  top: 18%;
+  width: min(420px, 80vw);
+  background: rgba(13, 25, 30, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 28px;
+  padding: 28px;
+  box-shadow: 0 40px 80px rgba(7, 14, 17, 0.55);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  z-index: 1;
+}
+
+.mockupHeader {
+  display: flex;
+  justify-content: space-between;
+  color: var(--muted);
+  font-size: 0.85rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding-bottom: 12px;
+}
+
+.chatBubbleUser,
+.chatBubbleReply {
+  border-radius: 16px;
+  padding: 14px 18px;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.chatBubbleUser {
+  background: rgba(37, 211, 102, 0.12);
+  align-self: flex-start;
+}
+
+.chatBubbleReply {
+  background: rgba(255, 255, 255, 0.06);
+  align-self: flex-end;
+}
+
+.metrics {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 8px;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.metrics strong {
+  display: block;
+  color: var(--foreground);
+  font-family: var(--font-space-grotesk);
+  font-size: 1.4rem;
+}
+
+@media (max-width: 1100px) {
+  .mockupCard {
+    position: relative;
+    right: auto;
+    top: auto;
+    margin-top: 60px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding-top: 80px;
+  }
+
+  .actions {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .mockupCard {
+    width: 100%;
+  }
+}

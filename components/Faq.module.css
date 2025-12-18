@@ -1,0 +1,57 @@
+.section {
+  padding: 90px 0 110px;
+}
+
+.inner {
+  max-width: 860px;
+  margin: 0 auto;
+  display: grid;
+  gap: 30px;
+}
+
+.inner h2 {
+  font-family: var(--font-space-grotesk);
+  font-size: clamp(2rem, 2.6vw, 2.4rem);
+  text-align: center;
+}
+
+.list {
+  display: grid;
+  gap: 18px;
+}
+
+.item {
+  border-radius: 20px;
+  padding: 22px 26px;
+  background: rgba(11, 19, 23, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.item summary {
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1.05rem;
+  list-style: none;
+}
+
+.item summary::-webkit-details-marker {
+  display: none;
+}
+
+.item summary::after {
+  content: '+';
+  float: right;
+  transition: transform 0.2s ease;
+  font-size: 1.2rem;
+}
+
+.item[open] summary::after {
+  transform: rotate(45deg);
+}
+
+.item p {
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}

@@ -1,0 +1,138 @@
+.section {
+  padding: 120px 0 100px;
+}
+
+.header {
+  text-align: center;
+  max-width: 640px;
+  margin: 0 auto 56px;
+}
+
+.header span {
+  display: inline-block;
+  padding: 8px 18px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 999px;
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin-bottom: 20px;
+}
+
+.header h2 {
+  font-family: var(--font-space-grotesk);
+  font-size: clamp(2rem, 2.8vw, 2.6rem);
+  margin-bottom: 16px;
+}
+
+.header p {
+  color: var(--muted);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+}
+
+.card {
+  border-radius: 24px;
+  background: rgba(13, 23, 27, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  position: relative;
+  overflow: hidden;
+}
+
+.popular {
+  background: linear-gradient(160deg, rgba(22, 40, 51, 0.94), rgba(20, 65, 55, 0.94));
+  border-color: rgba(37, 211, 102, 0.4);
+}
+
+.ribbon {
+  position: absolute;
+  top: 22px;
+  right: -38px;
+  background: var(--primary);
+  color: #073b29;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 8px 46px;
+  transform: rotate(45deg);
+}
+
+.card h3 {
+  font-family: var(--font-space-grotesk);
+  font-size: 1.4rem;
+}
+
+.price {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  margin: 14px 0;
+}
+
+.price span {
+  font-size: 2.5rem;
+  font-family: var(--font-space-grotesk);
+  color: var(--primary);
+}
+
+.price small {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.card p {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.card ul {
+  display: grid;
+  gap: 12px;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 0.92rem;
+}
+
+.card li::before {
+  content: '•';
+  color: var(--accent);
+  margin-right: 10px;
+}
+
+.button {
+  margin-top: auto;
+  align-self: flex-start;
+  padding: 12px 22px;
+  border-radius: 999px;
+  background: rgba(37, 211, 102, 0.16);
+  color: var(--foreground);
+  border: 1px solid rgba(37, 211, 102, 0.3);
+  font-weight: 600;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.button:hover {
+  background: rgba(37, 211, 102, 0.24);
+  transform: translateY(-1px);
+}
+
+@media (max-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section {
+    padding: 90px 0;
+  }
+}
